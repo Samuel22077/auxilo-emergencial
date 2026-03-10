@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <div class="imagens"> -->
+  <!-- <img src="img1.jpg" alt="Imagem 1"> -->
+  <!-- <img src="img2.jpg" alt="Imagem 2"> -->
+  <!-- <img src="img3.jpg" alt="Imagem 3"> -->
+<!-- </div> -->
+  /* .imagens {
+  display: flex;        /* Deixa os elementos em linha */
+  gap: 10px;            /* Espaço entre as imagens */
+}
+
+/* .imagens img { */
+  width: 100px;         /* Largura de cada imagem */
+  height: auto;         /* Mantém proporção */
+} */
+ <!-- parte da coluna -->
+
+  
+  <p>Seção 1</p>
+<hr>
+<p>Seção 2</p>
+  css
+  .hr {
+  border: none;          /* Remove a borda padrão */
+  border-top: 1px solid #ccc;  /* Borda fina superior */
+  margin: 10px 0;        /* Espaçamento acima e abaixo */
+} 
+  *linha separadora*
+
+
+  . O HTML (Estrutura de Caixas)
+Aqui, temos uma "caixa mãe" que segura tudo, e dentro dela, duas "caixas filhas" (os cards).
+
+HTML
+<div class="container-geral">
+
+  <div class="card">
+    <img src="sua-imagem-1.jpg" class="imagem-topo">
+    <div class="texto-card">
+      <p class="data-hora">🕒 Em 06/03/2026 às 11h34</p>
+      <h2 class="titulo">Faltam 30 dias para a Páscoa: como organizar o cardápio...</h2>
+      <p class="nome-autor">Por Amanda Lopes</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="sua-imagem-2.jpg" class="imagem-topo">
+    <div class="texto-card">
+      <p class="data-hora">🕒 Em 05/03/2026 às 17h12</p>
+      <h2 class="titulo">Segundo a psicologia, pessoas que arrumam tudo...</h2>
+      <p class="nome-autor">Por Amanda Lopes</p>
+    </div>
+  </div>
+</div>
+  css
+  /* Configuração da página */
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Deixa os cards lado a lado */
+.container-geral {
+  display: flex;
+  justify-content: center; /* Centraliza os cards no meio da tela */
+  gap: 25px;               /* Espaço entre um card e outro */
+  padding: 40px;
+}
+
+/* Estilo do Card Branco */
+.card {
+  background-color: white;
+  width: 450px;
+  border-radius: 12px;     /* Arredonda as pontas do card */
+  overflow: hidden;        /* Faz a imagem respeitar o arredondado do card */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Sombra suave no fundo */
+  text-align: center;
+}
+
+/* Ajuste da Imagem */
+.imagem-topo {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;       /* Corta a imagem sem esticar */
+}
+
+/* Espaçamento interno dos textos */
+.texto-card {
+  padding: 20px;
+}
+
+.titulo {
+  font-size: 18px;
+  color: #222;
+  line-height: 1.4;        /* Melhora o espaço entre as linhas do texto */
+  margin: 10px 0;
+}
+
+.data-hora, .nome-autor {
+  font-size: 13px;
+  color: #888;
+}
+*estrutura de caixa*
+
+  1 imagem na frente e 2 do lado
+  <div class="grid-noticias">
+  <div class="noticia-principal">
+    <p class="chapeu">Alta do petróleo</p>
+    <h1>Priorizar o lucro ou segurar alta de combustíveis? Guerra no Irã impõe dilema à Petrobras</h1>
+    <p class="resumo">Reajustes ainda não foram repassados ao consumidor...</p>
+  </div>
+
+  <div class="noticia-lateral">
+    <img src="imagem1.jpg">
+    <div class="overlay">
+      <p>Irã cria animação com Trump ao lado do diabo...</p>
+    </div>
+  </div>
+
+  <div class="noticia-lateral">
+    <img src="imagem2.jpg">
+    <div class="overlay">
+      <p>Janela despenca e passageira morre ao ser lançada...</p>
+    </div>
+  </div>
+</div>
+CSS
+  .grid-noticias {
+  display: grid;
+  /* Criamos 2 colunas: a primeira é maior (2 partes) e a segunda menor (1 parte) */
+  grid-template-columns: 2fr 1fr; 
+  /* Criamos 2 linhas de altura igual */
+  grid-template-rows: 1fr 1fr;
+  gap: 15px; /* Espaço entre os cards */
+  height: 500px; /* Altura total do bloco de notícias */
+  background-color: #121212;
+  padding: 15px;
+}
+
+.noticia-principal {
+  /* Faz esta div ocupar da linha 1 até a 3 (ou seja, 2 linhas de altura) */
+  grid-row: 1 / 3; 
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.noticia-lateral {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Para as imagens ocuparem todo o espaço do card lateral */
+.noticia-lateral img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+para colocar o horario
+  <div class="barra-topo">
+  <div class="logo">MEU PORTAL</div>
+  <div class="data-hora">🕒 10/03/2026 às 16:00</div>
+</div>
+CSS
+  .barra-topo {
+  display: flex;
+  background-color: #1a1a1a;
+  padding: 10px 20px;
+}
+
+
+  .data-hora {
+  text-align: right; /* Alinha o texto na direita */
+  width: 100%;       /* Garante que a div use a tela toda */
+  display: block;    /* Força a div a ser uma linha inteira */
+  padding-right: 20px; /* Para não colar na borda da tela */
+  color: #888;}
+
+  .logo{
+      text-align: right; /* Alinha o texto na direita */
+  width: 100%;       /* Garante que a div use a tela toda */
+  display: block;    /* Força a div a ser uma linha inteira */
+  padding-right: 20px; /* Para não colar na borda da tela */
+  color: #888;}
+  
